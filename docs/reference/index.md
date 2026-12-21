@@ -11,7 +11,7 @@ applies_to:
 
 # Elastic cloud control (ECCTL) [ecctl-overview]
 
-ecctl is the command-line interface for the [Elastic Cloud](https://www.elastic.co/docs/api/doc/cloud) and [Elastic Cloud Enterprise](https://www.elastic.co/docs/api/doc/cloud-enterprise/) (ECE) APIs. It wraps typical operations commonly needed by operators within a single command line tool.
+ecctl is the command-line interface for the [Elastic Cloud](https://www.elastic.co/docs/api/cloud) and [Elastic Cloud Enterprise](https://www.elastic.co/docs/api/cloud-enterprise) (ECE) APIs. It wraps typical operations commonly needed by operators within a single command line tool.
 
 Benefits of ecctl:
 

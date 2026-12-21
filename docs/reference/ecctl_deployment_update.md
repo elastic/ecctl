@@ -18,7 +18,7 @@ updates a deployment from a file definition: Defaulting prune_orphans=false, mak
 
 It is possible to use "--generate-update-payload" as: "ecctl deployment show --generate-update-payload …​" to obtain a valid update payload from an existing deployment which can be manually edited in before it is sent as a "--file" flag argument. See "ecctl deployment show --help" for a valid example.
 
-Read more about the deployment definition in [ECE Deployment APIs](https://www.elastic.co/docs/api/doc/cloud-enterprise/group/endpoint-deployments).
+Read more about the deployment definition in [ECE Deployment APIs](https://www.elastic.co/docs/api/cloud-enterprise/group/endpoint-deployments).
 
 ```
 ecctl deployment update -f <file definition.json> [flags]

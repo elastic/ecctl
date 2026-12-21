@@ -28,7 +28,7 @@ mapped_pages:
 
 # Elastic Cloud Control (ECCTL) release notes
 
-[Elastic Cloud Control (ECCTL)](/reference/index.md) is the command-line interface for the [Elastic Cloud](https://www.elastic.co/docs/api/doc/cloud) and [Elastic Cloud Enterprise](https://www.elastic.co/docs/api/doc/cloud-enterprise/) (ECE) APIs. It wraps typical operations commonly needed by operators within a single command line tool.
+[Elastic Cloud Control (ECCTL)](/reference/index.md) is the command-line interface for the [Elastic Cloud](https://www.elastic.co/docs/api/cloud) and [Elastic Cloud Enterprise](https://www.elastic.co/docs/api/cloud-enterprise) (ECE) APIs. It wraps typical operations commonly needed by operators within a single command line tool.
 
 Review the changes, fixes, and more in each version of ECCTL.
 
